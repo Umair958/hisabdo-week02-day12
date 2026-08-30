@@ -1,6 +1,6 @@
 # Day 12 - Smart Expense Categorization (Improved)
 
-HisabDo AI/ML Internship
+Xictek Systems AI/ML Internship
 **Intern:** Umair Ahmed Siddiqui
 
 ## What's New
